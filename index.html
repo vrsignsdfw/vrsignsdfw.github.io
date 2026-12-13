@@ -39,9 +39,9 @@
   .card .icon{font-size:28px;margin-bottom:12px}
   .card h3{font-size:19px;margin-bottom:8px}
   .card p{color:var(--muted);font-size:15px}
-  .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
   .gallery figure{background:var(--card);border-radius:16px;overflow:hidden;box-shadow:0 4px 18px rgba(0,0,0,.07)}
-  .gallery img{width:100%;height:230px;object-fit:cover;display:block}
+  .gallery img{width:100%;height:200px;object-fit:cover;display:block}
   .gallery figcaption{padding:14px 18px;font-weight:600}
   .gallery figcaption span{display:block;font-weight:400;color:var(--muted);font-size:14px}
   .note{color:var(--muted);font-size:14px;margin-top:18px}
@@ -54,6 +54,8 @@
   .area p{color:#d8d8d8;max-width:760px}
   .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
   .chip{border:1px solid rgba(255,255,255,.35);padding:6px 14px;border-radius:999px;font-size:14px}
+  .faq{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  .faq .card h3{font-size:17px}
   .contact{text-align:center}
   .contact .btn{font-size:18px;padding:15px 36px}
   footer{background:var(--navy);color:#aebdd2;text-align:center;padding:30px 20px;font-size:14px}
@@ -61,11 +63,11 @@
   @media(max-width:860px){
     .hero-inner{grid-template-columns:1fr;padding-top:40px}
     .hero h1{font-size:32px}
-    .grid,.gallery{grid-template-columns:1fr 1fr}
+    .grid,.gallery,.faq{grid-template-columns:1fr 1fr}
     .steps{grid-template-columns:1fr 1fr}
     .nav nav a:not(.cta-btn){display:none}
   }
-  @media(max-width:540px){.grid,.gallery,.steps{grid-template-columns:1fr}.area{padding:30px 22px}}
+  @media(max-width:540px){.grid,.gallery,.steps,.faq{grid-template-columns:1fr}.area{padding:30px 22px}}
 </style>
 </head>
 <body>
@@ -74,7 +76,8 @@
     <a class="brand" href="#"><img src="logo.jpg" alt="VR Signs and Graphics logo"></a>
     <nav>
       <a href="#services">Services</a>
-      <a href="#styles">Sign Styles</a>
+      <a href="#examples">Examples</a>
+      <a href="#faq">FAQ</a>
       <a href="#process">Process</a>
       <a class="cta-btn" href="#contact">Free Quote</a>
     </nav>
@@ -88,7 +91,7 @@
       <p>VR Signs &amp; Graphics designs, fabricates, and installs custom signs for restaurants, retail stores, salons, and offices across Dallas–Fort Worth. 達拉斯招牌設計、製作、安裝，一站搞定。</p>
       <div class="actions">
         <a class="btn btn-gold" href="#contact">Get a Free Quote</a>
-        <a class="btn btn-ghost" href="#styles">See Sign Styles</a>
+        <a class="btn btn-ghost" href="#examples">See Sign Examples</a>
       </div>
     </div>
     <img src="hero-restaurant.webp" alt="Illuminated channel letter sign for a restaurant at night">
@@ -104,20 +107,22 @@
     <div class="card"><div class="icon">🌙</div><h3>LED Neon</h3><p>Modern LED neon flex with the warm glow of glass neon — safer, brighter, and built to last in Texas heat. 霓虹燈</p></div>
     <div class="card"><div class="icon">🚗</div><h3>Vehicle Graphics</h3><p>Decals, lettering, and partial wraps that turn your work vehicle into a moving billboard. 車貼</p></div>
     <div class="card"><div class="icon">🪟</div><h3>Window &amp; Wall Decals</h3><p>Storefront window graphics, hours, logos, and interior wall branding. 櫥窗貼</p></div>
-    <div class="card"><div class="icon">🏳️</div><h3>Banners &amp; Menu Boards</h3><p>Grand-opening banners, A-frames, and clean, readable menu walls for restaurants and tea shops. 橫幅 · 菜單牆</p></div>
+    <div class="card"><div class="icon">🏳️</div><h3>Banners &amp; Menu Boards</h3><p>Grand-opening banners, A-frames, and clean, readable menu boards for restaurants and cafés. 橫幅 · 菜單牆</p></div>
   </div>
 </section>
 
-<section id="styles">
-  <h2>One shop, <span class="gold">six sign styles</span></h2>
-  <p class="sub">Not sure which style fits your store? Here is the same tea shop in six directions we can build for you.</p>
+<section id="examples">
+  <h2>Sign examples by <span class="gold">business</span></h2>
+  <p class="sub">Restaurants, salons, gyms, clinics — whatever you run in DFW, we design the sign to fit your storefront and your brand. 以下為設計概念示意。</p>
   <div class="gallery">
-    <figure><img src="style-lightbox.webp" alt="Minimal white lightbox sign"><figcaption>Minimal Lightbox<span>Clean and timeless — fits any store.</span></figcaption></figure>
-    <figure><img src="style-neon.webp" alt="Pink and blue LED neon sign"><figcaption>LED Neon<span>The one drivers notice at night.</span></figcaption></figure>
-    <figure><img src="style-wood.webp" alt="Warm wood sign with lanterns"><figcaption>Warm Wood<span>Cozy, handcrafted, tea-house feel.</span></figcaption></figure>
-    <figure><img src="style-blackgold.webp" alt="Black and gold premium sign"><figcaption>Black &amp; Gold<span>Premium brand presence.</span></figcaption></figure>
-    <figure><img src="style-halo.webp" alt="Halo-lit acrylic letters"><figcaption>Halo-Lit Letters<span>Soft backlight, understated at night.</span></figcaption></figure>
-    <figure><img src="style-blade.webp" alt="Round blade sign"><figcaption>Blade Sign<span>Visible from down the sidewalk.</span></figcaption></figure>
+    <figure><img src="ind-coffee.webp" alt="Coffee shop with warm illuminated channel letters"><figcaption>Coffee Shop<span>Channel Letters</span></figcaption></figure>
+    <figure><img src="ind-nails.webp" alt="Nail salon with elegant pink and white illuminated sign"><figcaption>Nail Salon<span>Illuminated Sign</span></figcaption></figure>
+    <figure><img src="ind-barber.webp" alt="Barbershop with classic sign and barber pole"><figcaption>Barbershop<span>Backlit Sign + Barber Pole</span></figcaption></figure>
+    <figure><img src="ind-mexican.webp" alt="Mexican restaurant with colorful marquee sign"><figcaption>Mexican Restaurant<span>Colorful Channel Letters</span></figcaption></figure>
+    <figure><img src="ind-burger.webp" alt="Burger restaurant with bold channel letter sign"><figcaption>Burger Joint<span>Bold Channel Letters</span></figcaption></figure>
+    <figure><img src="ind-gym.webp" alt="Fitness gym with strong modern backlit sign"><figcaption>Fitness Gym<span>Modern Backlit Sign</span></figcaption></figure>
+    <figure><img src="ind-dental.webp" alt="Dental clinic with clean professional lightbox sign"><figcaption>Dental Clinic<span>Lightbox Sign</span></figcaption></figure>
+    <figure><img src="ind-auto.webp" alt="Auto repair shop with clear bold sign above service bays"><figcaption>Auto Repair<span>Bold Cabinet Sign</span></figcaption></figure>
   </div>
   <p class="note">Design concepts shown. Every sign is sized to your storefront, plaza rules, and city permit requirements — no oversized signs that get rejected.</p>
 </section>
@@ -133,10 +138,21 @@
   </div>
 </section>
 
+<section id="faq">
+  <h2>Common <span class="gold">questions</span></h2>
+  <p class="sub">New store, rebrand, or replacing an old sign — here is what most DFW business owners ask us first.</p>
+  <div class="faq">
+    <div class="card"><h3>Will my sign pass city permit and landlord rules?</h3><p>We size every sign to your storefront, your plaza's sign criteria, and city permit requirements before fabrication — signs that are too big or full-bleed get rejected, so we design within the rules from the start.</p></div>
+    <div class="card"><h3>How do I get a quote?</h3><p>Send us a photo of your storefront, the rough width of your space, and the style you like. We reply with a design direction and an itemized quote. 傳店面照片給我們即可估價。</p></div>
+    <div class="card"><h3>Channel letters or a lightbox — which is right for me?</h3><p>Channel letters give a premium 3D look and read clearly at night. Lightboxes are clean, bright, and easy to update. Tell us your business type and budget range and we will recommend the fit.</p></div>
+    <div class="card"><h3>Which areas do you serve?</h3><p>We design, fabricate, and install across Dallas–Fort Worth, including Richardson, Plano, Carrollton, Arlington, Garland, Irving, and Frisco. English and 中文 both welcome.</p></div>
+  </div>
+</section>
+
 <section>
   <div class="area">
     <h2>Serving Dallas–Fort Worth</h2>
-    <p>Based in the DFW metroplex, we work with restaurants, milk tea shops, nail salons, clinics, and retail stores — in English and 中文.</p>
+    <p>Based in the DFW metroplex, we work with restaurants, coffee shops, nail salons, barbershops, gyms, clinics, auto shops, and retail stores — in English and 中文.</p>
     <div class="chips">
       <span class="chip">Dallas</span><span class="chip">Richardson</span><span class="chip">Plano</span>
       <span class="chip">Carrollton</span><span class="chip">Arlington</span><span class="chip">Fort Worth</span>
