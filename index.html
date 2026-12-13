@@ -66,8 +66,20 @@
   .chip{border:1px solid rgba(255,255,255,.35);padding:6px 14px;border-radius:999px;font-size:14px}
   .faq{display:grid;grid-template-columns:1fr 1fr;gap:20px}
   .faq .card h3{font-size:17px}
+  .why{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+  .why .card{border-top:3px solid var(--gold)}
+  .why .icon{font-size:30px;margin-bottom:12px}
   .contact{text-align:center}
   .contact .btn{font-size:18px;padding:15px 36px}
+  .quote-form{max-width:640px;margin:34px auto 0;text-align:left;background:var(--card);border-radius:18px;padding:30px;box-shadow:0 8px 30px rgba(0,0,0,.09);border-top:4px solid var(--gold)}
+  .quote-form label{display:block;font-weight:700;font-size:14px;margin:0 0 6px;color:var(--ink)}
+  .quote-form input,.quote-form select,.quote-form textarea{width:100%;padding:12px 14px;margin-bottom:18px;border:1.5px solid #ddd6c4;border-radius:10px;font:inherit;font-size:15px;background:#fffdf7;color:var(--ink)}
+  .quote-form input:focus,.quote-form select:focus,.quote-form textarea:focus{outline:2px solid var(--gold);border-color:var(--gold)}
+  .quote-form textarea{min-height:96px;resize:vertical}
+  .quote-form button{width:100%;border:0;cursor:pointer;font:inherit}
+  .quote-form .form-note{text-align:center;color:var(--muted);font-size:14px;margin-top:14px}
+  .quote-form .form-note a{color:#8a6d14;font-weight:700}
+  .sticky-bar{display:none}
   footer{background:var(--navy);color:#aebdd2;text-align:center;padding:30px 20px;font-size:14px}
   footer .gold{color:var(--gold)}
   @media(max-width:860px){
@@ -75,11 +87,18 @@
     .hero h1{font-size:42px}
     .hero-collage{grid-template-rows:180px 160px}
     .hero-collage .c4{left:0;bottom:-26px;height:126px}
-    .grid,.gallery,.faq{grid-template-columns:1fr 1fr}
+    .grid,.gallery,.faq,.why{grid-template-columns:1fr 1fr}
     .steps{grid-template-columns:1fr 1fr}
     .nav nav a:not(.cta-btn){display:none}
   }
-  @media(max-width:540px){.grid,.gallery,.steps,.faq{grid-template-columns:1fr}.area{padding:30px 22px}}
+  @media(max-width:540px){.grid,.gallery,.steps,.faq,.why{grid-template-columns:1fr}.area{padding:30px 22px}.quote-form{padding:22px}}
+  @media(max-width:768px){
+    body{padding-bottom:72px}
+    .sticky-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(13,13,13,.96);box-shadow:0 -4px 20px rgba(0,0,0,.35)}
+    .sticky-bar a{flex:1;text-align:center;padding:13px 8px;border-radius:999px;font-weight:800;font-size:15px}
+    .sticky-call{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#171205}
+    .sticky-quote{border:1.5px solid var(--gold2);color:var(--gold2)}
+  }
 </style>
 </head>
 <body>
@@ -185,6 +204,29 @@
   </div>
 </section>
 
+<section id="why">
+  <h2>Why choose <span class="gold">VR Signs</span></h2>
+  <p class="sub">One local team from first sketch to final install — no hand-offs, no surprises.</p>
+  <div class="why">
+    <div class="card"><div class="icon">🗣️</div><h3>Bilingual Service</h3><p>English / 中文 both welcome. 用中文溝通也完全沒問題，設計和報價講清楚。</p></div>
+    <div class="card"><div class="icon">🛠️</div><h3>Design to Installation</h3><p>Design, fabrication, permit sizing, and professional installation handled by one team. 設計、製作、安裝一條龍。</p></div>
+    <div class="card"><div class="icon">📍</div><h3>Local DFW Team</h3><p>Based in Dallas–Fort Worth and on site in person — we know plaza sign rules and city permits here.</p></div>
+    <div class="card"><div class="icon">✏️</div><h3>Free Quote &amp; Design Concept</h3><p>Send a storefront photo and get a free quote with a design direction before you commit. 免費估價與設計概念。</p></div>
+  </div>
+</section>
+
+<section id="areas">
+  <div class="area">
+    <h2>Serving Dallas–Fort Worth</h2>
+    <p>Based in the DFW metroplex, we work with restaurants, coffee shops, nail salons, barbershops, gyms, clinics, auto shops, and retail stores — in English and 中文.</p>
+    <div class="chips">
+      <span class="chip">Dallas</span><span class="chip">Fort Worth</span><span class="chip">Plano</span>
+      <span class="chip">Richardson</span><span class="chip">Irving</span><span class="chip">Arlington</span>
+      <span class="chip">Carrollton</span><span class="chip">Garland</span>
+    </div>
+  </div>
+</section>
+
 <section id="faq">
   <h2>Common <span class="gold">questions</span></h2>
   <p class="sub">New store, rebrand, or replacing an old sign — here is what most DFW business owners ask us first.</p>
@@ -196,29 +238,46 @@
   </div>
 </section>
 
-<section>
-  <div class="area">
-    <h2>Serving Dallas–Fort Worth</h2>
-    <p>Based in the DFW metroplex, we work with restaurants, coffee shops, nail salons, barbershops, gyms, clinics, auto shops, and retail stores — in English and 中文.</p>
-    <div class="chips">
-      <span class="chip">Dallas</span><span class="chip">Richardson</span><span class="chip">Plano</span>
-      <span class="chip">Carrollton</span><span class="chip">Arlington</span><span class="chip">Fort Worth</span>
-      <span class="chip">Garland</span><span class="chip">Irving</span><span class="chip">Frisco</span>
-    </div>
-  </div>
-</section>
-
 <section id="contact" class="contact">
   <h2>Get your <span class="gold">free quote</span></h2>
   <p class="sub" style="margin-left:auto;margin-right:auto">Tell us your storefront size, the style you want, and whether it should light up. We reply with a design direction and price.</p>
   <a class="btn btn-gold" href="tel:+16826839135">Call 682-683-9135</a>
   <a class="btn" href="mailto:mermaidchien.us@gmail.com?subject=Sign%20Quote%20Request%20-%20VR%20Signs">Email Us for a Quote</a>
   <p class="note">中文也可以，直接寫信給我們。</p>
+  <form class="quote-form" id="quote-form" action="mailto:mermaidchien.us@gmail.com?subject=Sign%20Quote%20Request%20-%20VR%20Signs" method="post" enctype="text/plain">
+    <label for="qf-business">Business name 店名</label>
+    <input id="qf-business" name="Business name" type="text" placeholder="e.g. Sakura Sushi" required>
+    <label for="qf-type">Sign type 招牌種類</label>
+    <select id="qf-type" name="Sign type" required>
+      <option value="">Select a sign type…</option>
+      <option>Channel Letters</option>
+      <option>Lightbox</option>
+      <option>LED Neon</option>
+      <option>Yard Signs</option>
+      <option>Vehicle</option>
+      <option>Window</option>
+      <option>Banner</option>
+      <option>Other</option>
+    </select>
+    <label for="qf-size">Approx size 大約尺寸</label>
+    <input id="qf-size" name="Approx size" type="text" placeholder="e.g. storefront 20 ft wide">
+    <label for="qf-phone">Phone 電話</label>
+    <input id="qf-phone" name="Phone" type="tel" placeholder="Best number to reach you" required>
+    <label for="qf-message">Message 訊息</label>
+    <textarea id="qf-message" name="Message" placeholder="Tell us about your storefront, style you like, lit or unlit… 中文也可以"></textarea>
+    <button class="btn btn-gold" type="submit">Request Free Quote</button>
+    <p class="form-note">Prefer to talk? Call <a href="tel:+16826839135">682-683-9135</a></p>
+  </form>
 </section>
 
 <footer>
   <p><span class="gold">VR Signs &amp; Graphics</span> · Dallas–Fort Worth, TX</p>
   <p>Channel Letters · Lightboxes · LED Neon · Vehicle Graphics · Banners · Menu Boards</p>
 </footer>
+
+<div class="sticky-bar">
+  <a class="sticky-call" href="tel:+16826839135">📞 Call 682-683-9135</a>
+  <a class="sticky-quote" href="#quote-form">Free Quote</a>
+</div>
 </body>
 </html>
