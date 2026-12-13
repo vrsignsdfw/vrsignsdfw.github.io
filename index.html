@@ -20,16 +20,25 @@
   .nav nav a{opacity:.92}
   .nav nav a:hover{color:#8a6d14}
   .cta-btn{background:var(--gold);color:#fff!important;font-weight:700;padding:9px 18px;border-radius:999px}
-  .hero{background:linear-gradient(180deg,var(--navy),var(--navy2));color:#fff}
-  .hero-inner{max-width:1120px;margin:0 auto;padding:56px 20px 64px;display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
-  .hero h1{font-size:42px;line-height:1.18;margin-bottom:16px}
-  .hero h1 .gold{color:var(--gold)}
-  .hero p{color:#d8d8d8;font-size:18px;margin-bottom:26px}
-  .hero .actions{display:flex;gap:14px;flex-wrap:wrap}
+  .hero{position:relative;overflow:hidden;color:#fff;background:radial-gradient(900px 520px at 88% -10%,rgba(201,162,39,.38),transparent 60%),radial-gradient(700px 500px at -10% 110%,rgba(201,162,39,.16),transparent 55%),linear-gradient(135deg,#0d0d0d 0%,#171512 55%,#241d10 100%)}
+  .hero::after{content:"";position:absolute;inset:auto -10% -42% 38%;height:420px;background:radial-gradient(closest-side,rgba(227,197,101,.22),transparent);pointer-events:none}
+  .hero-inner{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:72px 20px 84px;display:grid;grid-template-columns:1.02fr .98fr;gap:48px;align-items:center}
+  .hero-eyebrow{display:inline-block;color:var(--gold2);border:1px solid rgba(227,197,101,.5);border-radius:999px;padding:6px 14px;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;margin-bottom:20px;background:rgba(201,162,39,.08)}
+  .hero h1{font-size:58px;line-height:1.05;letter-spacing:-.02em;margin-bottom:20px;font-weight:850}
+  .hero h1 .gold{color:var(--gold2)}
+  .hero p{color:#e6e1d4;font-size:19px;margin-bottom:30px;max-width:540px}
+  .hero .actions{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:30px}
   .btn{display:inline-block;padding:13px 26px;border-radius:999px;font-weight:700}
-  .btn-gold{background:var(--gold);color:var(--navy)}
-  .btn-ghost{border:1.5px solid rgba(255,255,255,.55);color:#fff}
-  .hero img{width:100%;border-radius:18px;box-shadow:0 24px 60px rgba(0,0,0,.45)}
+  .btn-gold{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#171205;box-shadow:0 10px 28px rgba(201,162,39,.35)}
+  .btn-ghost{border:1.5px solid rgba(255,255,255,.55);color:#fff;background:rgba(255,255,255,.04)}
+  .hero-trust{display:flex;flex-wrap:wrap;gap:10px 18px;color:#cfc7ae;font-size:14px;font-weight:600;letter-spacing:.02em}
+  .hero-trust span::before{content:"◆";color:var(--gold);font-size:10px;margin-right:8px;vertical-align:2px}
+  .hero-collage{position:relative;display:grid;grid-template-columns:1.15fr .85fr;grid-template-rows:210px 190px;gap:16px}
+  .hero-collage img{width:100%;height:100%;object-fit:cover;border-radius:20px;box-shadow:0 24px 60px rgba(0,0,0,.5);border:1px solid rgba(255,255,255,.14)}
+  .hero-collage .c1{grid-row:span 2;transform:rotate(-1.2deg)}
+  .hero-collage .c2{transform:rotate(1.4deg) translateY(8px)}
+  .hero-collage .c3{transform:rotate(-1deg)}
+  .hero-collage .c4{position:absolute;width:46%;height:150px;left:-34px;bottom:-34px;transform:rotate(2deg);border:3px solid #171512}
   section{max-width:1120px;margin:0 auto;padding:64px 20px}
   h2{font-size:30px;margin-bottom:10px}
   h2 .gold{color:#b8860b}
@@ -62,8 +71,10 @@
   footer{background:var(--navy);color:#aebdd2;text-align:center;padding:30px 20px;font-size:14px}
   footer .gold{color:var(--gold)}
   @media(max-width:860px){
-    .hero-inner{grid-template-columns:1fr;padding-top:40px}
-    .hero h1{font-size:32px}
+    .hero-inner{grid-template-columns:1fr;padding:48px 20px 64px;gap:44px}
+    .hero h1{font-size:42px}
+    .hero-collage{grid-template-rows:180px 160px}
+    .hero-collage .c4{left:0;bottom:-26px;height:126px}
     .grid,.gallery,.faq{grid-template-columns:1fr 1fr}
     .steps{grid-template-columns:1fr 1fr}
     .nav nav a:not(.cta-btn){display:none}
@@ -88,14 +99,21 @@
 <div class="hero">
   <div class="hero-inner">
     <div>
-      <h1>Signs that make your business <span class="gold">impossible to miss.</span></h1>
-      <p>VR Signs &amp; Graphics designs, fabricates, and installs custom signs for restaurants, retail stores, salons, and offices across Dallas–Fort Worth. 達拉斯招牌設計、製作、安裝，一站搞定。</p>
+      <span class="hero-eyebrow">Custom Signs · Dallas–Fort Worth</span>
+      <h1>Signs that get you <span class="gold">noticed.</span></h1>
+      <p>VR Signs &amp; Graphics designs, fabricates, and installs custom signs for restaurants, retail, salons, and offices across DFW — from premium dimensional letters to mascot lightboxes people photograph. 達拉斯招牌設計、製作、安裝，一站搞定。</p>
       <div class="actions">
-        <a class="btn btn-gold" href="#contact">Get a Free Quote</a>
-        <a class="btn btn-ghost" href="#examples">See Sign Examples</a>
+        <a class="btn btn-gold" href="tel:+16826839135">Call 682-683-9135</a>
+        <a class="btn btn-ghost" href="#contact">Get a Free Quote</a>
       </div>
+      <div class="hero-trust"><span>Channel Letters</span><span>LED Neon</span><span>Mascot Signs</span><span>Yard Signs</span></div>
     </div>
-    <img src="pf-spa.webp" alt="Bronze dimensional letters for an upscale med spa">
+    <div class="hero-collage">
+      <img class="c1" src="eye-pet.webp" alt="Creative cartoon husky mascot sign for pet grooming">
+      <img class="c2" src="pf-spa.webp" alt="Bronze dimensional letters for an upscale med spa">
+      <img class="c3" src="in-neonart.webp" alt="Neon art wall in a beauty lounge">
+      <img class="c4" src="eye-mascot.webp" alt="Burger mascot lightbox sign glowing at night">
+    </div>
   </div>
 </div>
 
