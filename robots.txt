@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vrsignsdfw.dpdns.org/sitemap.xml
